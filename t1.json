@@ -3,7 +3,11 @@
 "plist":
 [ 
     
- 
+    {
+      "img": "txt:同在六识，明无明异",
+      "url": "grp:t_dhamma.json",
+      "txt": "丞庆佛法分享"
+    },  
 
     {
       "img": "txt:电视直播",
@@ -45,11 +49,7 @@
   
 
 
-    {
-      "img": "txt:丞庆佛法分享",
-      "url": "grp:t_dhamma.json",
-      "txt": "丞庆佛法分享"
-    },       
+     
     
    
     {
