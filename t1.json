@@ -10,6 +10,12 @@
     },  
 
     {
+      "img": "txt:曹興誠-心经三讲",
+      "url": "https://sites.google.com/view/keejoo/babu",
+      "txt": "曹興誠-心经三讲"
+    },  
+    
+    {
       "img": "txt:电视直播",
       "url": "pkg:com.app4joy.tvplayer",
       "txt": "电视直播"
