@@ -3,6 +3,11 @@
 "plist":
 [ 
    
+   {
+      "img": "txt:瑞幸咖啡",
+      "url": "https://raw.githubusercontent.com/3dflag/bytv/main/menglongshi.txt",
+      "txt": "瑞幸咖啡"
+    },  
     
     {
       "img": "txt:读《佛教 真难懂啊》有感",
